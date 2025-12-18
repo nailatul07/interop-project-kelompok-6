@@ -1,0 +1,51 @@
+{
+	"info": {
+		"_postman_id": "16a01bc7-d28e-4d5e-8007-f649a9bb3eb5",
+		"name": "Lead integrator",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48008986"
+	},
+	"item": [
+		{
+			"name": "integraor",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/integrate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"integrate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Vercel",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://lead-intregator.vercel.app/api/integrate",
+					"protocol": "https",
+					"host": [
+						"lead-intregator",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"integrate"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
