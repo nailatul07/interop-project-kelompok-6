@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "24d9c5a8-661f-47d0-8ab5-ba0c253e4549",
+		"name": "UAS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48009524",
+		"_collection_link": "https://arzuridhomaulana15795-3431626.postman.co/workspace/Arzu-Ridho-Maulana's-Workspace~38c3d7c6-402d-4d1c-86d3-d096c618d5ed/collection/48009524-24d9c5a8-661f-47d0-8ab5-ba0c253e4549?action=share&source=collection_link&creator=48009524"
+	},
+	"item": [
+		{
+			"name": "vendor a",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

@@ -20,3 +20,4 @@ export default app;
 
 console.log("Connected URL:", process.env.DATABASE_URL);
 
+// server kita
