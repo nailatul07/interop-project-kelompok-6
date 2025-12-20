@@ -12,7 +12,6 @@ app.get("/api/integrate", async (req, res) => {
 
     let output = [];
 
-    // VENDOR A -> diskon 10%
     
     vendorA.forEach(item => {
       const hargaAsli = parseInt(item.hrg, 10);
@@ -24,8 +23,6 @@ app.get("/api/integrate", async (req, res) => {
         sumber: "Vendor A"
       });
     });
-
-    // VENDOR B -> harga_final = price
    
     vendorB.forEach(item => {
       output.push({
@@ -34,8 +31,6 @@ app.get("/api/integrate", async (req, res) => {
         sumber: "Vendor B"
       });
     });
-
-    // VENDOR C -> add Recommended + hitung total harga
     
     vendorC.forEach(item => {
       let nama = item.details.name;
