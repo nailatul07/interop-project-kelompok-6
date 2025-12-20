@@ -38,7 +38,7 @@ app.get("/api/integrate", async (req, res) => {
       if (item.details.category === "Food") {
         nama += " (Recommended)";
       }
-
+      
       const hargaFinal = item.pricing.base_price + item.pricing.tax;
 
       output.push({
