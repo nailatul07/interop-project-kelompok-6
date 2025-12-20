@@ -27,7 +27,7 @@ Pengujian dilakukan menggunakan Postman dan browser untuk memastikan endpoint ti
 
 Sebagai bukti implementasi dan pengujian sistem, dibuat video demo yang menampilkan penejelasan kode, proses pemanggilan endpoint integrator serta hasil output penggabungan data dari seluruh vendor.
 
-- *Link:* [Masukkan Link Video Demo Integrator di sini]
+- *Link Drive kelompok 6 :* https://drive.google.com/drive/folders/1rVdgCufhg-KuAt164cVjNfdy-8jI68Gp?usp=sharing  
 
 == Penutup
 
