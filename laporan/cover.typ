@@ -1,5 +1,4 @@
 #align(center)[
-  // Judul
   #set text(size: 14pt)
   *UJIAN PRAKTIKUM AKHIR SEMESTER*
   \
@@ -10,18 +9,15 @@
 
   #v(1.5cm)
 
-  // Logo
   #image("images/logokampus.png", width: 5cm)
 
   #v(1.5cm)
 
-  // Mata Kuliah
   *MATA KULIAH :*  
   INTROPERABILITAS
 
   #v(0.5cm)
 
-  // Dosen
   *DOSEN PENGAMPU :*  
  Sepyan Purnama Kristanto,M.Kom.
 
